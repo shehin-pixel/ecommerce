@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>zyroshop — Home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="logo" href="index.html">zyroshop</a>
+        <nav class="nav-primary" aria-label="Main">
+          <a href="index.html" aria-current="page">Home</a>
+          <a href="collections.html">Collections</a>
+          <a href="collection-bag.html">Collection Bag</a>
+          <a href="about.html">About</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <section class="hero">
+        <h1>Timeless frocks &amp; faded glamour</h1>
+        <p>
+          zyroshop gathers vintage-inspired dresses, lace trims, and silhouettes
+          that feel borrowed from another era — made for modern romantics.
+        </p>
+        <a class="btn" href="collections.html">Browse the rails</a>
+      </section>
+      <section aria-labelledby="featured-heading">
+        <h2 id="featured-heading" class="section-title">Featured</h2>
+        <div class="grid-cards">
+          <article class="card">
+            <div class="card-image">
+              <img
+                src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=800&q=80"
+                alt="Woman wearing a soft vintage-style midi dress"
+                width="800"
+                height="1000"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <div class="card-body">
+              <h3>Parlour favourites</h3>
+              <p>Florals, puff sleeves, and hems that skim the ankle just so.</p>
+              <a class="card-link" href="collections.html">Open collections</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-image">
+              <img
+                src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=800&q=80"
+                alt="Vintage-inspired evening dress with classic lines"
+                width="800"
+                height="1000"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <div class="card-body">
+              <h3>Collection Bag</h3>
+              <p>From tea-length charm to swing-skirt twirl.</p>
+              <a class="card-link" href="collection-bag.html">Open collection bag</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-image">
+              <img
+                src="images/home-our-story.jpg"
+                alt="Clothing boutique interior with garments on display"
+                width="800"
+                height="1000"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+            <div class="card-body">
+              <h3>Our story</h3>
+              <p>How zyroshop sources pieces with patina and poise.</p>
+              <a class="card-link" href="about.html">Read about</a>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <p>© <span id="y"></span> zyroshop. <a href="about.html">Contact</a></p>
+    </footer>
+    <script>
+      document.getElementById("y").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>

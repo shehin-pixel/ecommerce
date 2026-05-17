@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>zyroshop — About</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="logo" href="index.html">zyroshop</a>
+        <nav class="nav-primary" aria-label="Main">
+          <a href="index.html">Home</a>
+          <a href="collections.html">Collections</a>
+          <a href="collection-bag.html">Collection Bag</a>
+          <a href="about.html" aria-current="page">About</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a> / About
+      </nav>
+      <div class="split">
+        <div class="split-visual">
+          <img
+            src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&w=900&q=80"
+            alt="Woman in a flowing dress in a field at golden hour"
+            width="900"
+            height="900"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+        <div class="prose">
+          <h1 class="section-title" style="text-align: left; margin-top: 0">
+            About zyroshop
+          </h1>
+          <p>
+            zyroshop began as a love letter to slow fashion: crinolines softened
+            by time, prints that look plucked from a postcard, and dresses that
+            ask for a spin on the parquet.
+          </p>
+          <p>
+            We hunt for vintage-inspired cuts, natural fibres where we can, and
+            details — pearl buttons, scalloped lace — that feel genuinely old
+            rather than merely retro.
+          </p>
+          <h2>Contact</h2>
+          <p>For orders, sizing, and trunk-show invitations:</p>
+          <ul class="contact-list">
+            <li>
+              Phone:
+              <a href="tel:8089265424">8089265424</a>
+              (tap to call on mobile)
+            </li>
+            <li>
+              Email:
+              <a href="mailto:zyroshop@gmail.com">zyroshop@gmail.com</a>
+            </li>
+          </ul>
+          <a class="btn btn-outline" href="collections.html">Shop collections</a>
+        </div>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <p>© <span id="y"></span> zyroshop. <a href="about.html">Contact</a></p>
+    </footer>
+    <script>
+      document.getElementById("y").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>zyroshop — Collections</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="logo" href="index.html">zyroshop</a>
+        <nav class="nav-primary" aria-label="Main">
+          <a href="index.html">Home</a>
+          <a href="collections.html" aria-current="page">Collections</a>
+          <a href="collection-bag.html">Collection Bag</a>
+          <a href="about.html">About</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a> / Collections
+      </nav>
+      <header class="hero" style="padding-top: var(--space-md)">
+        <h1>Collections</h1>
+        <p>
+          Small runs and one-of-a-kind finds. Start with our dress parlour, then
+          wander into lace, velvet, and Sunday bests.
+        </p>
+      </header>
+      <div class="grid-cards">
+        <article class="card">
+          <div class="card-image">
+            <img
+              src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=800&q=80"
+              alt="Vintage-style floral dress on a model"
+              width="800"
+              height="1000"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div class="card-body">
+            <h2>Vintage dresses</h2>
+            <p>Florals, lace yokes, and hems that recall the gramophone era.</p>
+            <a class="card-link" href="collection-bag.html">Explore collection bag</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-image">
+            <img
+              src="images/collections-velvet.jpg"
+              alt="Vintage-inspired evening dress in deep red"
+              width="800"
+              height="1000"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div class="card-body">
+            <h2>Velvet &amp; dusk</h2>
+            <p>Evening tones and candlelit necklines — arriving shortly.</p>
+            <a class="card-link" href="collections.html">Coming soon</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-image">
+            <img
+              src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=80"
+              alt="Soft vintage-style dress and accessories flatlay"
+              width="800"
+              height="1000"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div class="card-body">
+            <h2>Heirloom whites</h2>
+            <p>Eyelet, cotton lawn, and dresses made for garden aisles.</p>
+            <a class="card-link" href="collections.html">Coming soon</a>
+          </div>
+        </article>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <p>© <span id="y"></span> zyroshop. <a href="about.html">Contact</a></p>
+    </footer>
+    <script>
+      document.getElementById("y").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
